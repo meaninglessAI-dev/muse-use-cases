@@ -9,6 +9,11 @@ result — a tracker that stays up to date, a shipped open-source tool, a
 decision brief with sources, a watch that only pings you when something
 changes.
 
+Start with the **9 featured prompts** below for the deep-dive versions,
+or browse the **[100-use-case catalogue](USE-CASES.md)** — 10 categories
+of 10, from daily life and travel to coding, money, health, and
+automation — for the job in front of you.
+
 > Unofficial community collection by
 > [meaninglessAI](https://github.com/meaninglessAI-dev). Not affiliated
 > with Meta.
@@ -39,7 +44,7 @@ Every prompt here follows the same structure, because it works:
 - **Verification** — honest counts, a sample audit, and plain
   statements about what could not be accessed or checked.
 
-## The prompts
+## Featured prompts
 
 | Prompt | Use it when you want to… | You get |
 | --- | --- | --- |
@@ -53,6 +58,25 @@ Every prompt here follows the same structure, because it works:
 | [Personal Admin and Memory](prompts/08-personal-admin-and-memory.md) | Stop re-explaining yourself; get briefings and triage | Durable preferences, reminders, and a briefing that knows your context |
 | [Create Media](prompts/09-create-media.md) | Make an image, short video, or podcast briefing | Media generated to a brief, with limits stated up front |
 
+## 100 use cases
+
+The full catalogue, with every title linked, is in
+[USE-CASES.md](USE-CASES.md). Each entry has an outcome, a copy-paste
+prompt, the deliverable, and its approval or safety boundary.
+
+| Category | Use cases | Examples |
+| --- | --- | --- |
+| [Daily Life and Home](use-cases/01-daily-life-home.md) | 001–010 | Morning briefing, life-admin sweep, moving-house planner, gift radar |
+| [Food, Places and Travel](use-cases/02-food-places-travel.md) | 011–020 | Saved-places shortlist, trip planner, grocery list, local events radar |
+| [Work and Productivity](use-cases/03-work-productivity.md) | 021–030 | Meeting prep and follow-up, email triage, job applications, presentations |
+| [Coding and Open Source](use-cases/04-coding-open-source.md) | 031–040 | Novel tool gap check, repo audit, PR review, release notes |
+| [Research and Learning](use-cases/05-research-learning.md) | 041–050 | Decision brief, paper radar, 14-day learning plan, fact-checking |
+| [Money and Shopping](use-cases/06-money-shopping.md) | 051–060 | Budget from real spending, subscription audit, price-drop watch |
+| [Health and Fitness](use-cases/07-health-fitness.md) | 061–070 | Workout progression, sleep review, doctor-visit prep, habit tracker |
+| [Creative and Media](use-cases/08-creative-media.md) | 071–080 | Image and video briefs, podcast, playlist curator, game prototype |
+| [Social, Community and Content](use-cases/09-social-community-content.md) | 081–090 | Content calendar, social listening, newsletter, community events |
+| [Automation, Data and Systems](use-cases/10-automation-data-systems.md) | 091–100 | Personal dashboard, web-change watcher, personal CRM, build a skill |
+
 ## Safety and limits, stated plainly
 
 - **No prompt can scrape everything.** Social platforms enforce rate
@@ -65,14 +89,20 @@ Every prompt here follows the same structure, because it works:
   verified or marked unverified.
 - **Your decisions win.** Refreshes and automation must never overwrite
   a status, note, or call you recorded.
+- **Health and money prompts organise and educate.** They are not
+  diagnosis, treatment, dosage advice, or personalised financial or
+  tax advice; they prepare you for the professional who provides that.
 
 ## Contributing
 
 New prompts are welcome if they follow the pattern above:
 
-1. Add one file under `prompts/`, numbered and named by use case.
-2. Include: when to use it, what you get, inputs to fill, the
-   copy-paste prompt, and its approval boundary and limits.
+1. For a featured prompt, add one file under `prompts/`, numbered and
+   named by use case. For a catalogue entry, add it to the matching
+   category file under `use-cases/` with the next number, and list it
+   in [USE-CASES.md](USE-CASES.md).
+2. Include: the outcome, inputs to fill, the copy-paste prompt, what
+   you get, and its approval boundary and limits.
 3. Test it in a real Muse conversation and note what actually
    happened, including anything that failed.
 4. Keep it general: no hard-coded names, cities, or accounts that only
